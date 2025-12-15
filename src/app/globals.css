@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Base page smoothing */
+:root { color-scheme: dark light; }
+html, body { height: 100%; }
+
+/* Minor UI quality-of-life */
+* { -webkit-tap-highlight-color: transparent; }
